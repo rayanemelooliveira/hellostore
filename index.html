@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <div class="center"> 
+    <img src="imagens/ASaS.png"
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Store</title>
+    <link rel="stylesheet" href="stlye/css.css">
+
+    <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Store - Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <nav class="top-actions">
+        <button id="btn-atendimento">Central de Atendimento</button>
+        <button id="btn-login">Entre ou Cadastre-se</button>
+        <button id="btn-carrinho">Carrinho 🛒</button>
+      </nav>
+    </div>
+
+    <div class="main-nav">
+      <ul>
+        <li><a href="pages/casa.html">Casa</a></li>
+        <li><a href="pages/personagens.html">Personagens</a></li>
+        <li><a href="pages/brinquedos.html">Brinquedos e Pelúcias</a></li>
+        <li><a href="pages/papelaria.html">Papelaria</a></li>
+        <li><a href="pages/maquiagem.html">Maquiagem</a></li>
+      </ul>
+      <input type="search" placeholder="O que você procura...?">
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <button class="pill">LANÇAMENTOS</button>
+    <div class="product-carousel" id="lancamentos"></div>
+  </section>
+
+  <!-- Estoque -->
+  <section>
+    <button class="pill">EM ESTOQUE</button>
+    <div class="product-carousel" id="em-estoque"></div>
+  </section>
+
+  <!-- Promoção -->
+  <section>
+    <button class="pill">PROMOÇÃO!!!</button>
+    <div class="product-carousel" id="promocao"></div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-links">
+      <div>
+        <h4>Recursos</h4>
+        <a href="#">Política de privacidade</a><br>
+        <a href="#">Termos de uso</a>
+      </div>
+      <div>
+        <h4>Lojistas</h4>
+        <a href="#">Confira onde comprar</a>
+      </div>
+    </div>
+    <p>© 2025 SANRIO CO., LTD.</p>
+    <div class="footer-characters">
+      <img src="images/placeholder.png" alt="Hello Kitty" height="50">
+      <img src="images/placeholder.png" alt="My Melody" height="50">
+      <img src="images/placeholder.png" alt="Pompompurin" height="50">
+    </div>
+  </footer>
+
+  <!-- Modais -->
+  <div class="modal" id="modal-atendimento">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Central de Atendimento</h2>
+      <form>
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="E-mail" required>
+        <textarea placeholder="Mensagem"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-login">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Entre ou Cadastre-se</h2>
+      <form>
+        <input type="email" placeholder="E-mail" required>
+        <input type="password" placeholder="Senha" required>
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-carrinho">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Carrinho</h2>
+      <div id="cart-items"></div>
+      <p id="cart-total">Total: R$0,00</p>
+      <button id="checkout">Finalizar compra</button>
+    </div>
+  </div>
+</body>
+</html>
+
+  
+
